@@ -1,3 +1,4 @@
+# Deploy the static app through GitHub Pages.
 name: Deploy Vegan Scanner to GitHub Pages
 on:
   push:
